@@ -19,7 +19,6 @@ public class PedidoService {
         if (cupom != null) {
             if (cupom.equals("DESC10")) {
                 total = total * 0.9;
-                total = total + total;
             }
             if (cupom.equals("DESC20")) {
                 total = total * 0.8;
@@ -31,8 +30,10 @@ public class PedidoService {
         if (total > 500) {
             total = total * 0.95;
         }
-        if (total < 0) total = 0;
-        System.out.println("Pedido do cliente " + cliente + " processado com total: " + total);
+        if (total < 0) {
+            total = 0;
+            System.out.println("Pedido do cliente " + cliente + " processado com total: " + total);
+        }
         return total;
     }
 
