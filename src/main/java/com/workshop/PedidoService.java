@@ -19,6 +19,7 @@ public class PedidoService {
         if (cupom != null) {
             if (cupom.equals("DESC10")) {
                 total = total * 0.9;
+                total = total + total;
             }
             if (cupom.equals("DESC20")) {
                 total = total * 0.8;

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="checkstyle-10.21.1-all">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/checkstyle-10.21.1-all.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
